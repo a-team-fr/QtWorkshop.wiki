@@ -21,7 +21,7 @@
 * [x] Dynamical creation of marker (as a rectangle, an image or anything else you want) : each time one click on the map a marker is created, when clicking on an existing marker it gets deleted
 
 ## :moneybag: useful ressources ##
-* more than 40 sounds in /res/wav
+* [Unesco "world heritage" web service](http://whc.unesco.org/en/list/georss/)
 
 
 ## :baby: Newbies area ##
@@ -31,23 +31,39 @@
 
 | QML types |  Module    | Useful for...  |
 | :--------: | :--------: | :------------- |
-| MouseArea | QtQuick | make your own control |
-| Button| QtQuick.Controls 2 | self explanatory | 
-| SoundEffect| QtMultimedia | play a sound | 
-
+| Plugin | Location | service provider : "osm", "here","esri"... |
+| Map| Location | Display a map using a given __plugin__ | 
+| PositionSource| Positioning | give your __position__ | 
+| MapCircle| Location | A circle marker to position on your map|
+| MapQuickItem| Location | A map container to position any item on your map|
+| MapItemView| Location | A view to position items on your map|
+| GeocodeModel| Location | will give you the coordinate of an address|
+| PlaceSearchModel| Location | A geo queryable model providing items matching your __searchTerm__ in the given __searchArea__|
+| RouteQuery RouteModel| Location | create a navigation query|
 
 #### :information_source: useful information and hints
- * you can use `Qt.darker()` or `Qt.lighter()` to define shades of a given color
- * if you use QuickControls the background property of a control let you define how your control looks like
+ * use QtPositioning.coordinate to create a coordinate object from a given position
+ * use atDistanceAndAzimuth to create a coordinate relative to another
+* use _supportedMapTypes_ property to get the list of map type supported and _activeMapType_ to select : `activeMapType = supportedMapTypes[0] `
+* XmlListModel is very handy to display the content of a georss.
+```qml
+    XmlListModel
+    {
+        id:bikeModel
+        source: "https://www.capitalbikeshare.com/data/stations/bikeStations.xml"
+        query: "/stations/station"
+        XmlRole { name: "latitude"; query: "lat/string()"; isKey: true }
+        XmlRole { name: "longitude"; query: "long/string()"; isKey: true }
+    }
+```
 
 #### :warning: cautions and warnings 
- N/A
+ * check services provider limitations about free plan / features
 
 </details>
 
 ## secondary objectives (only for the braves :trophy: ) ##
 #### :rage4: very difficult 
-* [x] create markers from a json content (one can be find in the useful ressources)
 * [x] place a picture for every restaurants around us within 2km
 * [x] Geocode/reverse geocode each time a marker is clicked, display its address and position
 
@@ -55,4 +71,4 @@
 * [x] display the navigation from your current position to a selected POI
 
 #### :godmode: God mode
-* [x] write your own plugin
+* [x] Show the unesco world heritage on a map, for every entry display the picture and the description
