@@ -37,7 +37,7 @@
 
 
 #### :information_source: useful information and hints
- * 
+ N/A 
 
 #### :warning: cautions and warnings 
  N/A
@@ -46,11 +46,11 @@
 
 ## secondary objectives (only for the braves :trophy: ) ##
 #### :rage4: very difficult 
-* [x] deploy to iOS or Android, manage rotation and saving to camera roll
+* [x] deploy to iOS or Android, manage rotation and save to the camera roll
 
 
 #### :goberserk: Nightmare 
-* [x] read the camera frame to read a QRCode
+* [x] read the camera frame to scan a QRCode
 
 #### :godmode: God mode
-* [x] add eye recognition using OpenCV
+* [x] add eyes recognition using OpenCV
