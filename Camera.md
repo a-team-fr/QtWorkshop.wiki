@@ -1,24 +1,28 @@
 # Camera # 
-![](https://user-images.githubusercontent.com/9682519/53844959-ac0afb80-3fa7-11e9-9340-28f6b744f221.png)
+![topic_camera](https://user-images.githubusercontent.com/9682519/53849742-2e4feb80-3fb9-11e9-9a8c-47a8e5380a17.png)
 
 | :sweat_smile: (difficulty)|  :hourglass:   (time-Box) | :link: (related to) | 
 | :------------------------:|:-------------------------:|:--------------------|
-| :one: / :five:            | 60 - 90 mn                |Multimedia             
+| :three: / :five:            | 60 - 90 mn                |Multimedia             
 
 ## :heavy_check_mark: primary objectives ##
 #### :suspect: Peace of cake
-* [x] Play a sound when pressing on colored rectangle
-* [x] repeat with a numbered of rectangle of different shades and colors
+* [x] Start the camera and show its viewfinder
 
 #### :rage1: Easy
-* [x] Have a way to repeat sounds 
+* [x] add some UI to select the camera, control flash, mode...
+* [x] take a photo, see preview
+* [x] control the zoom by pinching the viewfinder
+
+
 
 #### :rage3: Normal
-* [x] Trigger sounds (and pressing animation) from keys
+* [x] support video recording
+* [x] add a timer for delayed capture
 
   
 ## :moneybag: useful ressources ##
-* more than 40 sounds in /res/wav
+* N/A
 
 
 ## :baby: Newbies area ##
@@ -28,14 +32,12 @@
 
 | QML types |  Module    | Useful for...  |
 | :--------: | :--------: | :------------- |
-| MouseArea | QtQuick | make your own control |
-| Button| QtQuick.Controls 2 | self explanatory | 
-| SoundEffect| QtMultimedia | play a sound | 
+| Camera| QtMultimedia | Control a camera | 
+| VideoOutput| QtMultimedia | viewfinder | 
 
 
 #### :information_source: useful information and hints
- * you can use `Qt.darker()` or `Qt.lighter()` to define shades of a given color
- * if you use QuickControls the background property of a control let you define how your control looks like
+ * 
 
 #### :warning: cautions and warnings 
  N/A
@@ -44,12 +46,11 @@
 
 ## secondary objectives (only for the braves :trophy: ) ##
 #### :rage4: very difficult 
-* [x] record and replay the sound sequence
-* [x] create a nice animation when pressed with particles emitter
+* [x] deploy to iOS or Android, manage rotation and saving to camera roll
+
 
 #### :goberserk: Nightmare 
-* [x] replay should be time accurate
-* [x] save the result on disk
+* [x] read the camera frame to read a QRCode
 
 #### :godmode: God mode
-* [x] create a "memory game"  : a random sequence is played first, then you need to repeat the right sequence without error
+* [x] add eye recognition using OpenCV
