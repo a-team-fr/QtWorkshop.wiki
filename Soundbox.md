@@ -6,7 +6,7 @@
 | :one: / :five:            | 60 - 90 mn                |Multimedia             
 
 ## :heavy_check_mark: primary objectives ##
-#### :suspect: Peace of cake
+#### :suspect: Piece of cake
 * [x] Play a sound when pressing on colored rectangle
 * [x] repeat with a numbered of rectangle of different shades and colors
 
