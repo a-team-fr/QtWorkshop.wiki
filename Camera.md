@@ -6,7 +6,7 @@
 | :three: / :five:            | 60 - 90 mn                |Multimedia             
 
 ## :heavy_check_mark: primary objectives ##
-#### :suspect: Peace of cake
+#### :suspect: Piece of cake
 * [x] Start the camera and show its viewfinder
 
 #### :rage1: Easy
