@@ -8,7 +8,9 @@
 For every steps, reproduce the image
 ## Step 1 : 
 #### Create rectangle as in the image below ####
+
 <img width="30%" src="https://user-images.githubusercontent.com/9682519/53922634-6e74a400-4075-11e9-996d-4c2e324af56b.png">
+
 1. center the rectangle
  
 #### optional ####
@@ -16,7 +18,9 @@ For every steps, reproduce the image
 
 ## Step 2 :
 #### Reproduce the picture ####
+
 <img width="30%" src="https://user-images.githubusercontent.com/9682519/53922635-6e74a400-4075-11e9-8c2e-8e93846be0ad.png">
+
  1. using binding on x,y properties
  2. using anchors
  3. using a positionner
@@ -31,7 +35,7 @@ For every steps, reproduce the image
 
 <img width="30%" src="https://user-images.githubusercontent.com/9682519/53922637-6e74a400-4075-11e9-96d6-1f6ea7056f20.png">
 
- 1. using layout
+ 1. using a layout
  1. using a grid and a repeater 
  1. using a view
 
