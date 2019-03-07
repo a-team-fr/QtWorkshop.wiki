@@ -5,10 +5,9 @@
 * [Map](https://github.com/a-team-fr/QtWorkshop/wiki/Map)
 
 ## Status : in progress
-
+* [Warmup](https://github.com/a-team-fr/QtWorkshop/wiki/Warmup)
 
 ## Status : draft
-* [Warmup](https://github.com/a-team-fr/QtWorkshop/wiki/Warmup)
 * [Text to speech](https://github.com/a-team-fr/QtWorkshop/wiki/TTS)
 * [Sensors](https://github.com/a-team-fr/QtWorkshop/wiki/Sensors)
 * [DataViz](https://github.com/a-team-fr/QtWorkshop/wiki/DataViz)
