@@ -6,7 +6,7 @@
 | :one: / :five:            | 60 - 90 mn                |Location, Location             
 
 ## :heavy_check_mark: primary objectives ##
-#### :suspect: Peace of cake
+#### :suspect: Piece of cake
 * [x] Select a location services provider
 * [x] Add a map
 
