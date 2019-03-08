@@ -1,5 +1,5 @@
 # Text To Speech # 
-<img width="747" alt="capture d ecran 2019-03-07 a 23 35 15" src="https://user-images.githubusercontent.com/9682519/53994157-cec91b80-4131-11e9-8c90-c9782dc6bd42.png">
+![image](https://user-images.githubusercontent.com/9682519/54057290-c97fd580-41f2-11e9-9221-4dcf49efa2e4.png)
 
 
 | :sweat_smile: (difficulty)|  :hourglass:   (time-Box) | :link: (related to) | 
@@ -31,7 +31,7 @@
 
 
 #### :information_source: useful information and hints
-A QTextToSpeech object as already been passed into the QML world as a context property named tts
+A custom TTS Helper object as already been passed into the QML world as a context property named _ttsHelper_, it is also creating a QTextToSpeech property available as _tts_
 #### :warning: cautions and warnings 
  N/A
 
