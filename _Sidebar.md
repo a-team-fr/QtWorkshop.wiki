@@ -4,12 +4,12 @@
 * [Camera](https://github.com/a-team-fr/QtWorkshop/wiki/Camera)
 * [Map](https://github.com/a-team-fr/QtWorkshop/wiki/Map)
 * [Text to speech](https://github.com/a-team-fr/QtWorkshop/wiki/TTS)
+* [Sensors](https://github.com/a-team-fr/QtWorkshop/wiki/Sensors)
 
 ## Status : in progress
 * [Warmup](https://github.com/a-team-fr/QtWorkshop/wiki/Warmup)
 
 ## Status : draft
-* [Sensors](https://github.com/a-team-fr/QtWorkshop/wiki/Sensors)
 * [DataViz](https://github.com/a-team-fr/QtWorkshop/wiki/DataViz)
 * [Flick'r](https://github.com/a-team-fr/QtWorkshop/wiki/Flickr)
 * [Free](https://github.com/a-team-fr/QtWorkshop/wiki/Free)
