@@ -1,24 +1,23 @@
 # Text To Speech # 
-![](https://user-images.githubusercontent.com/9682519/53844959-ac0afb80-3fa7-11e9-9340-28f6b744f221.png)
+<img width="747" alt="capture d ecran 2019-03-07 a 23 35 15" src="https://user-images.githubusercontent.com/9682519/53994157-cec91b80-4131-11e9-8c90-c9782dc6bd42.png">
+
 
 | :sweat_smile: (difficulty)|  :hourglass:   (time-Box) | :link: (related to) | 
 | :------------------------:|:-------------------------:|:--------------------|
-| :one: / :five:            | 60 - 90 mn                |Multimedia             
+| :one: / :five:            | 15 mn                |texttospeech C++/QML             
 
 ## :heavy_check_mark: primary objectives ##
-#### :suspect: Peace of cake
-* [x] Play a sound when pressing on colored rectangle
-* [x] repeat with a numbered of rectangle of different shades and colors
+#### :suspect: Piece of cake
+* [x] Input a text and pass it through the system text2speech service
 
 #### :rage1: Easy
-* [x] Have a way to repeat sounds 
+* [x] control pitch & rate
 
 #### :rage3: Normal
-* [x] Trigger sounds (and pressing animation) from keys
-
+* [x] control locale and voice selection
   
 ## :moneybag: useful ressources ##
-* more than 40 sounds in /res/wav
+* QTextToSpeech from C++ world
 
 
 ## :baby: Newbies area ##
@@ -28,28 +27,12 @@
 
 | QML types |  Module    | Useful for...  |
 | :--------: | :--------: | :------------- |
-| MouseArea | QtQuick | make your own control |
-| Button| QtQuick.Controls 2 | self explanatory | 
-| SoundEffect| QtMultimedia | play a sound | 
+| QTextToSpeech | QtTextToSpeech | access your host TTS system |
 
 
 #### :information_source: useful information and hints
- * you can use `Qt.darker()` or `Qt.lighter()` to define shades of a given color
- * if you use QuickControls the background property of a control let you define how your control looks like
-
+A QTextToSpeech object as already been passed into the QML world as a context property named tts
 #### :warning: cautions and warnings 
  N/A
 
 </details>
-
-## secondary objectives (only for the braves :trophy: ) ##
-#### :rage4: very difficult 
-* [x] record and replay the sound sequence
-* [x] create a nice animation when pressed with particles emitter
-
-#### :goberserk: Nightmare 
-* [x] replay should be time accurate
-* [x] save the result on disk
-
-#### :godmode: God mode
-* [x] create a "memory game"  : a random sequence is played first, then you need to repeat the right sequence without error
