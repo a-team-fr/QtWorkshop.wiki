@@ -1,24 +1,24 @@
 # Sensors # 
-![](https://user-images.githubusercontent.com/9682519/53844959-ac0afb80-3fa7-11e9-9340-28f6b744f221.png)
+![image](https://user-images.githubusercontent.com/9682519/54057487-65114600-41f3-11e9-9514-556377411dde.png)
 
 | :sweat_smile: (difficulty)|  :hourglass:   (time-Box) | :link: (related to) | 
 | :------------------------:|:-------------------------:|:--------------------|
-| :one: / :five:            | 60 - 90 mn                |Multimedia             
+| :two: / :five:            | 30 - 60 mn                |Sensors             
+
+<font color="red">#Warning : it is strongly advise to have a working mobile kit available to proceed with this topic #</font>
 
 ## :heavy_check_mark: primary objectives ##
 #### :suspect: Peace of cake
-* [x] Play a sound when pressing on colored rectangle
-* [x] repeat with a numbered of rectangle of different shades and colors
+* [x] display the raw readings of a sensor
 
 #### :rage1: Easy
-* [x] Have a way to repeat sounds 
+* [x] list the available sensors 
 
 #### :rage3: Normal
-* [x] Trigger sounds (and pressing animation) from keys
-
+* [x] Create an ADI (Electronic Attitude Director Indicator)
   
 ## :moneybag: useful ressources ##
-* more than 40 sounds in /res/wav
+* N/A
 
 
 ## :baby: Newbies area ##
@@ -28,14 +28,14 @@
 
 | QML types |  Module    | Useful for...  |
 | :--------: | :--------: | :------------- |
-| MouseArea | QtQuick | make your own control |
-| Button| QtQuick.Controls 2 | self explanatory | 
-| SoundEffect| QtMultimedia | play a sound | 
+| Magnetometer | QtSensors | knowing the magnetometer field vector components with _reading.x_, _reading.y_ and _reading.z_ |
+| Gyroscope| QtSensors | knowing the rotation vector components with _reading.x_, _reading.y_ and _reading.z_ | 
+| OrientationSensor| QtSensors | knowing the device orientation with _reading.orientation_ which could be either **OrientationReading.TopUp**, **OrientationReading.TopDown**, **OrientationReading.LeftUp**, **OrientationReading.RightUp**, **OrientationReading.FaceUp** or **OrientationReading.FaceDown** |
+|TiltSensor |QtSensors| determining the euler angle (pitch, bank, heading)
 
 
 #### :information_source: useful information and hints
- * you can use `Qt.darker()` or `Qt.lighter()` to define shades of a given color
- * if you use QuickControls the background property of a control let you define how your control looks like
+ * Magnetomer can bear to the north or your nearest speaker !
 
 #### :warning: cautions and warnings 
  N/A
@@ -44,12 +44,8 @@
 
 ## secondary objectives (only for the braves :trophy: ) ##
 #### :rage4: very difficult 
-* [x] record and replay the sound sequence
-* [x] create a nice animation when pressed with particles emitter
+* [x] Create a maze game where the ball can be controled using the magnetometer
 
 #### :goberserk: Nightmare 
-* [x] replay should be time accurate
-* [x] save the result on disk
 
 #### :godmode: God mode
-* [x] create a "memory game"  : a random sequence is played first, then you need to repeat the right sequence without error
