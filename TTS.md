@@ -1,10 +1,12 @@
 # Text To Speech # 
 ![image](https://user-images.githubusercontent.com/9682519/54057290-c97fd580-41f2-11e9-9221-4dcf49efa2e4.png)
 
-
 | :sweat_smile: (difficulty)|  :hourglass:   (time-Box) | :link: (related to) | 
 | :------------------------:|:-------------------------:|:--------------------|
 | :one: / :five:            | 15 mn                |texttospeech C++/QML             
+
+Master TTS in QML : 
+* learn how to get C++ class or object available in QML
 
 ## :heavy_check_mark: primary objectives ##
 #### :suspect: Piece of cake
