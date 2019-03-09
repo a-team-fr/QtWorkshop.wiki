@@ -35,7 +35,9 @@ Use the (public flick'r feed)[https://www.flickr.com/services/feeds/docs/photos_
  * XmlListModel is very handy when it comes to get rss data : simply set the url to its source property and defined the model role you would like to have as xpath.
   <details>
 <summary>XmlListModel operating with flick'r (if you really don't want to bother)</summary>
+
 '''qml
+
      XmlListModel{
        id:flickerModel
        source: "http://api.flickr.com/services/feeds/photos_public.gne?format=rss2&tags=" + searchTag.text
@@ -49,8 +51,10 @@ Use the (public flick'r feed)[https://www.flickr.com/services/feeds/docs/photos_
        XmlRole { name:"title"; query: "title/string()"}
        XmlRole { name:"url"; query: "media:thumbnail/@url/string()"}
     }
+
 '''
   </details>
+
  * One can also use XMLHttpRequest (javascript object) to get data and for instance parse its result in json
 
 #### :warning: cautions and warnings 
