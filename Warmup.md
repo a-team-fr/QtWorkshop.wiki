@@ -1,4 +1,5 @@
 # Warmup #
+![4](https://user-images.githubusercontent.com/9682519/53922637-6e74a400-4075-11e9-96d6-1f6ea7056f20.png)
 
 | :sweat_smile: (difficulty)|  :hourglass:   (time-Box) | :link: (related to) | 
 | :------------------------:|:-------------------------:|:--------------------|
@@ -9,7 +10,6 @@ For every steps, reproduce the image
 * position and size items
 * use model-view-delage
 
-![4](https://user-images.githubusercontent.com/9682519/53922637-6e74a400-4075-11e9-96d6-1f6ea7056f20.png)
 
 ## Step 1 : 
 #### Create rectangle as in the image below ####
