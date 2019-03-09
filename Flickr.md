@@ -36,7 +36,7 @@ Use the (public flick'r feed)[https://www.flickr.com/services/feeds/docs/photos_
   <details>
 <summary>XmlListModel operating with flick'r (if you really don't want to bother)</summary>
 
-'''qml
+```QML
 
      XmlListModel{
        id:flickerModel
@@ -51,9 +51,10 @@ Use the (public flick'r feed)[https://www.flickr.com/services/feeds/docs/photos_
        XmlRole { name:"title"; query: "title/string()"}
        XmlRole { name:"url"; query: "media:thumbnail/@url/string()"}
     }
+```
 
-'''
   </details>
+
 
  * One can also use XMLHttpRequest (javascript object) to get data and for instance parse its result in json
 
