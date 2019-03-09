@@ -5,7 +5,7 @@
 | :------------------------:|:-------------------------:|:--------------------|
 | :two: / :five:            | 30 - 60 mn                |Multimedia             
 
-Use the (public flick'r feed)[https://www.flickr.com/services/feeds/docs/photos_public/] to display pictures...
+Use the [public flick'r feed](https://www.flickr.com/services/feeds/docs/photos_public/) to display pictures...
 
 ## :heavy_check_mark: primary objectives ##
 #### :suspect: Piece of cake
