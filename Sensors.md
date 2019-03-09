@@ -5,7 +5,9 @@
 | :------------------------:|:-------------------------:|:--------------------|
 | :two: / :five:            | 30 - 60 mn                |Sensors             
 
-<font color="red">#Warning : it is strongly advise to have a working mobile kit available to proceed with this topic #</font>
+**<font color="red">Warning : This topic is way more interesting with a mobile kit !!! </font>**
+
+Master your mobile device sensors with QML
 
 ## :heavy_check_mark: primary objectives ##
 #### :suspect: Peace of cake
