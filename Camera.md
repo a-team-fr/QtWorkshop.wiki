@@ -5,6 +5,12 @@
 | :------------------------:|:-------------------------:|:--------------------|
 | :three: / :five:            | 60 - 90 mn                |Multimedia             
 
+Master the camera in QML : 
+* show the camera viewfinder
+* control the camera : zoom, flash...
+* take a picture, a movie...
+
+
 ## :heavy_check_mark: primary objectives ##
 #### :suspect: Piece of cake
 * [x] Start the camera and show its viewfinder
