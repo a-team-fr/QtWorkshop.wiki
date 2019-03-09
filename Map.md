@@ -5,6 +5,13 @@
 | :------------------------:|:-------------------------:|:--------------------|
 | :one: / :five:            | 60 - 90 mn                |Location, Location             
 
+Get to know all about maps in QML : 
+* control the map : type, center position, zoom
+* add all type of marker elements to the map 
+* query the map services about specific element
+* ..
+
+
 ## :heavy_check_mark: primary objectives ##
 #### :suspect: Piece of cake
 * [x] Select a location services provider
