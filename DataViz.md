@@ -18,7 +18,7 @@ See how easy it is to show a basic Digital Terrain Model with DataViz
 ## :moneybag: useful ressources ##
 * an heightmap and satellite photo around Firenze are available within the project :
   * [.res/Firenze.png](https://github.com/a-team-fr/QtWorkshop/blob/master/res/Firenze.png) (screenshot from google map)
-  * [.res/heightmap.png](https://github.com/a-team-fr/QtWorkshop/blob/master/res/heightmap.png) (generated thanks to [terrain party](http:/terrain.party)) [ttt](www.a-team.fr)
+  * [.res/heightmap.png](https://github.com/a-team-fr/QtWorkshop/blob/master/res/heightmap.png) (generated thanks to [terrain party](http:/terrain.party))
 
 #### :warning: cautions and warnings 
 * unlike most of the QtModule, QtDataVisualization is not available in LGPL (but GPL v3) 
