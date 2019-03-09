@@ -5,6 +5,10 @@
 | :------------------------:|:-------------------------:|:--------------------|
 | :one: / :five:            | 60 - 90 mn                |Multimedia             
 
+Create a soundbox with QML : 
+* play/stop/pause/resume sounds
+* use repeater or views
+
 ## :heavy_check_mark: primary objectives ##
 #### :suspect: Piece of cake
 * [x] Play a sound when pressing on colored rectangle
