@@ -66,8 +66,9 @@ Use the (public flick'r feed)[https://www.flickr.com/services/feeds/docs/photos_
 ## secondary objectives (only for the braves :trophy: ) ##
 #### :rage4: very difficult 
 * [x] download image as full resolution but show a low res image until the full res image is not loaded
+* [x] upload a picture
 
 #### :goberserk: Nightmare 
-* [x] upload a picture
+* [x] display the Qt YouTube channel (https://www.youtube.com/feeds/videos.xml?channel_id=UCBcRF18a7Qf58cCRy5xuWwQ)
 
 #### :godmode: God mode
