@@ -3,7 +3,7 @@
 
 | :sweat_smile: (difficulty)|  :hourglass:   (time-Box) | :link: (related to) | 
 | :------------------------:|:-------------------------:|:--------------------|
-| :one: / :five:            | 60 - 90 mn                |Location, Location             
+| 3️⃣ / 5️⃣             | 60 - 90 mn                |Location, Positioning             
 
 Get to know all about maps in QML : 
 * control the map : type, center position, zoom
