@@ -1,5 +1,4 @@
 # Topics candidate list
-## Status : ready
 * [Warmup](https://github.com/a-team-fr/QtWorkshop/wiki/Warmup)
 * [SoundBox](https://github.com/a-team-fr/QtWorkshop/wiki/Soundbox)
 * [Camera](https://github.com/a-team-fr/QtWorkshop/wiki/Camera)
