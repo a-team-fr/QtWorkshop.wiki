@@ -7,4 +7,6 @@
 * [Sensors](https://github.com/a-team-fr/QtWorkshop/wiki/Sensors)
 * [Flick'r](https://github.com/a-team-fr/QtWorkshop/wiki/Flickr)
 * [DataViz](https://github.com/a-team-fr/QtWorkshop/wiki/DataViz)
+* [Messy](https://github.com/a-team-fr/QtWorkshop/wiki/Messy)
+* [Canvas](https://github.com/a-team-fr/QtWorkshop/wiki/Canvas)
 * [Free](https://github.com/a-team-fr/QtWorkshop/wiki/Free)
