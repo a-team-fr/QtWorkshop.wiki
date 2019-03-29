@@ -54,13 +54,14 @@ Get to know all about maps in QML :
 * use _supportedMapTypes_ property to get the list of map type supported and _activeMapType_ to select : `activeMapType = supportedMapTypes[0] `
 * XmlListModel is very handy to display the content of a georss.
 ```qml
-    XmlListModel
-    {
-        id:bikeModel
-        source: "https://www.capitalbikeshare.com/data/stations/bikeStations.xml"
-        query: "/stations/station"
-        XmlRole { name: "latitude"; query: "lat/string()"; isKey: true }
-        XmlRole { name: "longitude"; query: "long/string()"; isKey: true }
+    XmlListModel {
+        namespaceDeclarations: "declare namespace geo='http://www.w3.org/2003/01/geo/wgs84_pos#';"
+        source: "http://whc.unesco.org/en/list/georss/"
+        query: "/rss/channel/item"
+        XmlRole { name: "title"; query: "title/string()" }
+        XmlRole { name: "description"; query: "description/string()" }
+        XmlRole { name: "lat"; query: "geo:lat/string()" }
+        XmlRole { name: "long"; query: "geo:long/string()" }
     }
 ```
 
