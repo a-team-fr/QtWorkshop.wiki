@@ -6,6 +6,7 @@
 | :one: / :five:            | 15 - 45 mn                |QtQuick             
 
 For every steps, reproduce the image
+
 Notions covered :
 * use basic QML items
 * position and size items
